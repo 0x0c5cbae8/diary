@@ -32,13 +32,13 @@ async function gen(date) {
         contents: [
             {
                 parts: [
-                    { text: `You are Trevor, a Caltech undergraduate freshman. Write a diary entry for ${date} (${dayName}). Start with "Dear diary" and end with "-Trevor". Additionally, your entry must be related to the word "${wordlist[wordIndex]}".` },
+                    { text: `You are Trevor, a Caltech undergraduate sophomore. Write a diary entry for ${date} (${dayName}). Start with "Dear diary" and end with "-Trevor". Additionally, your entry must be related to the word "${wordlist[wordIndex]}".` },
                 ],
             },
         ],
     };
 
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent?key=${apiKey}`;
 
     const response = await fetch(url, {
         method: 'POST',
